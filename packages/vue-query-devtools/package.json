@@ -54,8 +54,8 @@
     "@vitejs/plugin-vue": "^5.2.1",
     "eslint-plugin-vue": "^9.27.0",
     "typescript": "5.6.3",
-    "vite": "^5.3.5",
-    "vue": "^3.4.27",
+    "vite": "^5.4.15",
+    "vue": "^3.0.0",
     "vue-tsc": "^2.1.10"
   },
   "peerDependencies": {
